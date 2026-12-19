@@ -1,0 +1,37 @@
+/* Smooth scrolling for navbar anchor links (#about, #ministries, #services, #media) */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #141414;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c81010;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a50d0d;
+}
+
+/* Custom text selection matching the church brand color */
+::selection {
+  background-color: #c81010;
+  color: #ffffff;
+}

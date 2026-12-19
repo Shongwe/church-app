@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --brand-red: #c81010;
+  --brand-red-dark: #a50d0d;
+  --brand-dark: #141414;
+  --brand-darker: #111111;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #141414;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+  }
+}
